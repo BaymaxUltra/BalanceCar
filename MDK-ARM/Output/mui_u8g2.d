@@ -1,0 +1,10 @@
+.\output\mui_u8g2.o: ..\User\U8g2\mui_u8g2.c
+.\output\mui_u8g2.o: ..\User\Include\mui.h
+.\output\mui_u8g2.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\mui_u8g2.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\mui_u8g2.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\mui_u8g2.o: ..\User\Include\u8g2.h
+.\output\mui_u8g2.o: ..\User\Include\u8x8.h
+.\output\mui_u8g2.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\mui_u8g2.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+.\output\mui_u8g2.o: ..\User\Include\mui_u8g2.h

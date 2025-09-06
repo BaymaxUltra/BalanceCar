@@ -1,0 +1,10 @@
+#ifndef __ENVIRONMENT_DETECTION_H
+#define __ENVIRONMENT_DETECTION_H
+
+
+
+
+
+#endif
+
+

@@ -1,0 +1,3 @@
+---- TargetSpeed Matches (2 in 2 files) ----
+BalanceCarBalanceHandle in BalanceControl.c (User\App) : 	BalParam.VelocityLoopOutput = BalCarVelocityLoopHandle(BalParam.TargetSpeed, EncoderLeftSpeed, EncoderRightSpeed);
+BalanceCarParam in sys.h (User\Include) : 	float BalCarTargetSpeed;	//平衡小车目标速度
